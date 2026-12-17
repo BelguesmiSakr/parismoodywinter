@@ -1,0 +1,2054 @@
+{
+ "look": "Ardoise",
+ "series_params": {
+  "temp": -0.06,
+  "tint": 0.01,
+  "curve": [
+   [
+    0,
+    0.025
+   ],
+   [
+    0.22,
+    0.18
+   ],
+   [
+    0.5,
+    0.49
+   ],
+   [
+    0.78,
+    0.78
+   ],
+   [
+    1,
+    0.95
+   ]
+  ],
+  "clarity": 0.15,
+  "sat": 0.72,
+  "sat_green": 0.6,
+  "sat_blue": 0.75,
+  "sat_warm": 1.08,
+  "green_shift": 10,
+  "split_shadow": [
+   -3,
+   -7
+  ],
+  "split_high": [
+   1,
+   2
+  ],
+  "vignette": 0.12,
+  "grain": 0.0
+ },
+ "bw_params": {
+  "bw": true,
+  "curve": [
+   [
+    0,
+    0.02
+   ],
+   [
+    0.22,
+    0.17
+   ],
+   [
+    0.5,
+    0.5
+   ],
+   [
+    0.78,
+    0.8
+   ],
+   [
+    1,
+    0.97
+   ]
+  ],
+  "clarity": 0.2
+ },
+ "photos": [
+  {
+   "n": 86,
+   "id": "086_IMG_1433",
+   "original": "IMG_1433.HEIC",
+   "chapter": "ciel",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": -0.1
+   },
+   "final_params": {
+    "ev": -0.1,
+    "temp": -0.06,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.18
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 1.08,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 89,
+   "id": "089_IMG_1438",
+   "original": "IMG_1438.HEIC",
+   "chapter": "ciel",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": -0.05,
+    "sat_warm": 1.0
+   },
+   "final_params": {
+    "ev": -0.05,
+    "temp": -0.06,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.18
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 1.0,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 91,
+   "id": "091_IMG_1440",
+   "original": "IMG_1440.HEIC",
+   "chapter": "ciel",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": -0.05
+   },
+   "final_params": {
+    "ev": -0.05,
+    "temp": -0.06,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.18
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 1.08,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 90,
+   "id": "090_IMG_1439",
+   "original": "IMG_1439.HEIC",
+   "chapter": "ciel",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": -0.05,
+    "bw": true,
+    "curve": [
+     [
+      0,
+      0.02
+     ],
+     [
+      0.22,
+      0.17
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.78,
+      0.8
+     ],
+     [
+      1,
+      0.97
+     ]
+    ],
+    "clarity": 0.2
+   },
+   "final_params": {
+    "ev": -0.05,
+    "temp": -0.06,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.02
+     ],
+     [
+      0.22,
+      0.17
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.78,
+      0.8
+     ],
+     [
+      1,
+      0.97
+     ]
+    ],
+    "clarity": 0.2,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 1.08,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0,
+    "bw": true
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 88,
+   "id": "088_IMG_1437",
+   "original": "IMG_1437.HEIC",
+   "chapter": "ciel",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": 0.0
+   },
+   "final_params": {
+    "ev": 0.0,
+    "temp": -0.06,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.18
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 1.08,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 93,
+   "id": "093_IMG_1442",
+   "original": "IMG_1442.HEIC",
+   "chapter": "ciel",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": 0.0
+   },
+   "final_params": {
+    "ev": 0.0,
+    "temp": -0.06,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.18
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 1.08,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 41,
+   "id": "041_IMG_1375",
+   "original": "IMG_1375.HEIC",
+   "chapter": "rasante",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": 0.05,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.21
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ]
+   },
+   "final_params": {
+    "ev": 0.05,
+    "temp": -0.06,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.21
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 1.08,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 4,
+   "id": "004_IMG_1346",
+   "original": "IMG_1346.HEIC",
+   "chapter": "rasante",
+   "crop": [
+    0,
+    0,
+    0.94,
+    1
+   ],
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": -0.15
+   },
+   "final_params": {
+    "ev": -0.15,
+    "temp": -0.06,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.18
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 1.08,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    4026,
+    5712
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 40,
+   "id": "040_IMG_1374",
+   "original": "IMG_1374.HEIC",
+   "chapter": "rasante",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": 0.0
+   },
+   "final_params": {
+    "ev": 0.0,
+    "temp": -0.06,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.18
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 1.08,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 55,
+   "id": "055_IMG_1387",
+   "original": "IMG_1387.HEIC",
+   "chapter": "rasante",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": -0.1
+   },
+   "final_params": {
+    "ev": -0.1,
+    "temp": -0.06,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.18
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 1.08,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 157,
+   "id": "157_IMG_8791",
+   "original": "IMG_8791.HEIC",
+   "chapter": "rasante",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": 0.0,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.17
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "vignette": 0.06,
+    "split_shadow": [
+     -1,
+     -2
+    ]
+   },
+   "final_params": {
+    "ev": 0.0,
+    "temp": -0.06,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.17
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 1.08,
+    "green_shift": 10,
+    "split_shadow": [
+     -1,
+     -2
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.06,
+    "grain": 0.0
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 149,
+   "id": "149_IMG_8772",
+   "original": "IMG_8772.HEIC",
+   "chapter": "rasante",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": -0.05,
+    "temp": -0.08,
+    "sat_warm": 0.8,
+    "sat": 0.66
+   },
+   "final_params": {
+    "ev": -0.05,
+    "temp": -0.08,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.18
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.66,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 0.8,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 150,
+   "id": "150_IMG_87741",
+   "original": "IMG_8774(1).HEIC",
+   "chapter": "rasante",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": 0.0,
+    "sat": 0.8
+   },
+   "final_params": {
+    "ev": 0.0,
+    "temp": -0.06,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.18
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.8,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 1.08,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 152,
+   "id": "152_IMG_8780",
+   "original": "IMG_8780.HEIC",
+   "chapter": "rasante",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": 0.0,
+    "temp": -0.07,
+    "sat_warm": 0.88
+   },
+   "final_params": {
+    "ev": 0.0,
+    "temp": -0.07,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.18
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 0.88,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 52,
+   "id": "052_IMG_1383",
+   "original": "IMG_1383.HEIC",
+   "chapter": "visages",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": -0.05,
+    "temp": -0.04
+   },
+   "final_params": {
+    "ev": -0.05,
+    "temp": -0.04,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.18
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 1.08,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 123,
+   "id": "123_IMG_5869",
+   "original": "IMG_5869.heic",
+   "chapter": "visages",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": 0.0,
+    "temp": -0.025,
+    "sat_warm": 1.12
+   },
+   "final_params": {
+    "ev": 0.0,
+    "temp": -0.025,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.18
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 1.12,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 142,
+   "id": "142_IMG_5911",
+   "original": "IMG_5911.heic",
+   "chapter": "visages",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": 0.15,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.2
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ]
+   },
+   "final_params": {
+    "ev": 0.15,
+    "temp": -0.06,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.2
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 1.08,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    4284,
+    5712
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 13,
+   "id": "013_IMG_13561",
+   "original": "IMG_1356(1).heic",
+   "chapter": "visages",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": 0.0,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.19
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ]
+   },
+   "final_params": {
+    "ev": 0.0,
+    "temp": -0.06,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.19
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 1.08,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 64,
+   "id": "064_IMG_1396",
+   "original": "IMG_1396.HEIC",
+   "chapter": "visages",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": -0.1,
+    "temp": -0.09,
+    "sat_warm": 0.92
+   },
+   "final_params": {
+    "ev": -0.1,
+    "temp": -0.09,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.18
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 0.92,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 154,
+   "id": "154_IMG_8786",
+   "original": "IMG_8786.HEIC",
+   "chapter": "visages",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": 0.0,
+    "bw": true,
+    "curve": [
+     [
+      0,
+      0.02
+     ],
+     [
+      0.22,
+      0.17
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.78,
+      0.8
+     ],
+     [
+      1,
+      0.97
+     ]
+    ],
+    "clarity": 0.2
+   },
+   "final_params": {
+    "ev": 0.0,
+    "temp": -0.06,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.02
+     ],
+     [
+      0.22,
+      0.17
+     ],
+     [
+      0.5,
+      0.5
+     ],
+     [
+      0.78,
+      0.8
+     ],
+     [
+      1,
+      0.97
+     ]
+    ],
+    "clarity": 0.2,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 1.08,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0,
+    "bw": true
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 131,
+   "id": "131_IMG_5889",
+   "original": "IMG_5889.heic",
+   "chapter": "visages",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": 0.0,
+    "temp": -0.03,
+    "sat_warm": 1.1
+   },
+   "final_params": {
+    "ev": 0.0,
+    "temp": -0.03,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.18
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 1.1,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 35,
+   "id": "035_IMG_1365",
+   "original": "IMG_1365.HEIC",
+   "chapter": "lampes",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": 0.0
+   },
+   "final_params": {
+    "ev": 0.0,
+    "temp": -0.06,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.18
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 1.08,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 60,
+   "id": "060_IMG_1389",
+   "original": "IMG_1389.HEIC",
+   "chapter": "lampes",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": -0.05
+   },
+   "final_params": {
+    "ev": -0.05,
+    "temp": -0.06,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.18
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 1.08,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 63,
+   "id": "063_IMG_1395",
+   "original": "IMG_1395.HEIC",
+   "chapter": "lampes",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": -0.05,
+    "temp": -0.07,
+    "sat_warm": 0.98
+   },
+   "final_params": {
+    "ev": -0.05,
+    "temp": -0.07,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.18
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 0.98,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 172,
+   "id": "172_PXL_20261216_153831038",
+   "original": "PXL_20261216_153831038.jpg",
+   "chapter": "lampes",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": -0.05,
+    "sat_warm": 0.95
+   },
+   "final_params": {
+    "ev": -0.05,
+    "temp": -0.06,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.18
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 0.95,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    3064,
+    4080
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 160,
+   "id": "160_IMG_8819",
+   "original": "IMG_8819.HEIC",
+   "chapter": "lampes",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": 0.05,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.19
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ]
+   },
+   "final_params": {
+    "ev": 0.05,
+    "temp": -0.06,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.19
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 1.08,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 70,
+   "id": "070_IMG_1405",
+   "original": "IMG_1405.HEIC",
+   "chapter": "lampes",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": 0.0,
+    "sat_blue": 0.62
+   },
+   "final_params": {
+    "ev": 0.0,
+    "temp": -0.06,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.18
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.62,
+    "sat_warm": 1.08,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 72,
+   "id": "072_IMG_1409",
+   "original": "IMG_1409.HEIC",
+   "chapter": "lampes",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": 0.0,
+    "sat_blue": 0.7
+   },
+   "final_params": {
+    "ev": 0.0,
+    "temp": -0.06,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.18
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.7,
+    "sat_warm": 1.08,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 143,
+   "id": "143_IMG_5935",
+   "original": "IMG_5935.heic",
+   "chapter": "lampes",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": 0.25,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.19
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ]
+   },
+   "final_params": {
+    "ev": 0.25,
+    "temp": -0.06,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.19
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 1.08,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  },
+  {
+   "n": 1,
+   "id": "001_IMG_1332",
+   "original": "IMG_1332.HEIC",
+   "chapter": "lampes",
+   "crop": null,
+   "rotation_deg": 0.0,
+   "adjustments": {
+    "ev": 0.05
+   },
+   "final_params": {
+    "ev": 0.05,
+    "temp": -0.06,
+    "tint": 0.01,
+    "curve": [
+     [
+      0,
+      0.025
+     ],
+     [
+      0.22,
+      0.18
+     ],
+     [
+      0.5,
+      0.49
+     ],
+     [
+      0.78,
+      0.78
+     ],
+     [
+      1,
+      0.95
+     ]
+    ],
+    "clarity": 0.15,
+    "sat": 0.72,
+    "sat_green": 0.6,
+    "sat_blue": 0.75,
+    "sat_warm": 1.08,
+    "green_shift": 10,
+    "split_shadow": [
+     -3,
+     -7
+    ],
+    "split_high": [
+     1,
+     2
+    ],
+    "vignette": 0.12,
+    "grain": 0.0
+   },
+   "size_full": [
+    3024,
+    4032
+   ],
+   "gps_removed": true
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lumière d'hiver</title>
+<meta name="description" content="Paris sous un ciel d'étain : trente photos au téléphone, décembre 2026. Photography Lxp week, EFREI.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="on-hero">
+
+<header class="bar glass">
+  <button class="bar-mark" type="button" data-go="0">Lumière d'hiver</button>
+  <nav class="bar-nav" aria-label="Chapitres" id="bar-nav"></nav>
+  <p class="bar-count" id="bar-count" aria-live="polite"></p>
+</header>
+
+<main class="deck" id="deck">
+  <section class="slide slide-hero is-current" aria-label="Ouverture">
+    <div class="sky" aria-hidden="true"><span class="orb orb-lamp"></span><span class="orb orb-slate"></span><span class="orb orb-mist"></span></div>
+    <div class="clouds" aria-hidden="true"><div class="cloud-layer far"></div><div class="cloud-layer near"></div></div>
+    <canvas class="rain rain-back" id="rain-back" aria-hidden="true"></canvas>
+    <div class="globe-space" id="globe-frame">
+      <div class="globe-glow" aria-hidden="true"></div>
+      <div class="globe" id="globe" aria-hidden="true"></div>
+    </div>
+    <div class="mist" aria-hidden="true"></div>
+    <h1 class="wordmark" id="wordmark"><span>lumière</span><span>d'hiver</span></h1>
+    <div class="hero-card glass">
+      <p class="statement">Paris sous un ciel d'étain</p>
+      <p class="tagline">Trente photos au téléphone, du 15 au 17 décembre 2026.</p>
+      <button class="enter" type="button" data-go="1">Entrer dans la série</button>
+    </div>
+    <p class="globe-hint">Glisser pour faire tourner</p>
+  </section>
+</main>
+
+<nav class="rail glass" id="rail" aria-label="Progression"></nav>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

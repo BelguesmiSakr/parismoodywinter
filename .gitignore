@@ -1,0 +1,16 @@
+# Python environment
+.venv/
+__pycache__/
+
+# Raw photos: never modified, and they contain GPS data
+originals/
+
+# Working files: includes work/gps_private.json (private locations) and large intermediates
+work/
+
+# Full-resolution exports, rebuilt by scripts/edit.py from originals/
+edited/
+
+# Local tool settings and design reference screenshots
+.claude/
+exp*.png

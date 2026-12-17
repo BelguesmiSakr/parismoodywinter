@@ -1,0 +1,214 @@
+{
+  "_comment": "Choix final des photos. Modifier l'ordre, les titres ou les lieux ici, puis lancer scripts/build_gallery.py. 'n' = numéro de la planche contact (work/contact_sheets). 'place': null si le lieu n'est pas sûr.",
+  "opening": 143,
+  "chapters": [
+    {
+      "key": "ciel",
+      "title": "Ciel d'étain",
+      "sub": "Joinville-le-Pont, 17 décembre",
+      "photos": [
+        {
+          "n": 86,
+          "title": "Le saule",
+          "place": "Joinville-le-Pont",
+          "skill": "Téléobjectif 5× : isoler un détail"
+        },
+        {
+          "n": 89,
+          "title": "Rideau de saule",
+          "place": "Joinville-le-Pont",
+          "skill": "Lumière chaude contre ciel froid"
+        },
+        {
+          "n": 91,
+          "title": "Péniches sous les branches",
+          "place": "Joinville-le-Pont",
+          "skill": "Cadrage naturel"
+        },
+        {
+          "n": 90,
+          "title": "L'allée nue",
+          "place": "Joinville-le-Pont",
+          "skill": "Symétrie et lignes de fuite ; conversion noir et blanc"
+        },
+        {
+          "n": 88,
+          "title": "Le banc",
+          "place": "Joinville-le-Pont",
+          "skill": "Mise au point sélective, arrière-plan flou"
+        },
+        {
+          "n": 93,
+          "title": "Le reflet",
+          "place": "Joinville-le-Pont",
+          "skill": "Composer avec un reflet"
+        }
+      ]
+    },
+    {
+      "key": "rasante",
+      "title": "Lumière rasante",
+      "sub": "Le soleil bas du 16 décembre",
+      "photos": [
+        {
+          "n": 41,
+          "title": "Les lampadaires du Pont Neuf",
+          "place": "Pont Neuf",
+          "skill": "Contre-jour et silhouette"
+        },
+        {
+          "n": 4,
+          "title": "Le rayon",
+          "place": "Jardin des Halles",
+          "skill": "Lumière rasante et reflet d'objectif"
+        },
+        {
+          "n": 40,
+          "title": "La pierre et la ville",
+          "place": "Pont Neuf",
+          "skill": "Mise au point sélective, arrière-plan flou"
+        },
+        {
+          "n": 55,
+          "title": "L'arche, +2 EV",
+          "place": "Musée du Louvre",
+          "skill": "Correction d'exposition positive"
+        },
+        {
+          "n": 157,
+          "title": "L'arche, −1,19 EV",
+          "place": "Musée du Louvre",
+          "skill": "Correction d'exposition négative"
+        },
+        {
+          "n": 149,
+          "title": "L'allée rousse",
+          "place": "Jardin des Halles",
+          "skill": "Lignes de fuite"
+        },
+        {
+          "n": 150,
+          "title": "La Samaritaine",
+          "place": "La Samaritaine",
+          "skill": "Contre-plongée"
+        },
+        {
+          "n": 152,
+          "title": "Par l'embrasure",
+          "place": "Pont Neuf",
+          "skill": "Cadrage naturel à contre-jour"
+        }
+      ]
+    },
+    {
+      "key": "visages",
+      "title": "Visages",
+      "sub": "Rencontres au fil de la marche",
+      "photos": [
+        {
+          "n": 52,
+          "title": "La harpiste",
+          "place": "Pont des Arts",
+          "skill": "Téléobjectif 5× : isoler un détail"
+        },
+        {
+          "n": 123,
+          "title": "Manteau crème",
+          "place": "Près du Pont Neuf",
+          "skill": "Mise au point sélective, arrière-plan flou"
+        },
+        {
+          "n": 142,
+          "title": "Sous la grande roue",
+          "place": "Rue de Rivoli",
+          "skill": "Correction d'exposition négative"
+        },
+        {
+          "n": 13,
+          "title": "La corneille",
+          "place": "Jardin des Halles",
+          "skill": "Mise au point sélective, arrière-plan flou"
+        },
+        {
+          "n": 64,
+          "title": "Jeanne d'Arc au soleil couchant",
+          "place": "Place des Pyramides",
+          "skill": "Téléobjectif 5× : isoler un détail"
+        },
+        {
+          "n": 154,
+          "title": "L'accordéoniste",
+          "place": "Pont Neuf",
+          "skill": "Portrait de rue en noir et blanc"
+        },
+        {
+          "n": 131,
+          "title": "Le passage",
+          "place": "Rue de Rivoli",
+          "skill": "Mise au point sélective, arrière-plan flou"
+        }
+      ]
+    },
+    {
+      "key": "lampes",
+      "title": "Quand les lampes s'allument",
+      "sub": "Quand le jour tombe",
+      "photos": [
+        {
+          "n": 35,
+          "title": "Filaments",
+          "place": "Les Halles",
+          "skill": "Lumière chaude contre ciel froid"
+        },
+        {
+          "n": 60,
+          "title": "Balcon, rue de Rivoli",
+          "place": "Rue de Rivoli",
+          "skill": "Téléobjectif 5× : isoler un détail"
+        },
+        {
+          "n": 63,
+          "title": "Les mascarons",
+          "place": "Rue de Rivoli",
+          "skill": "Téléobjectif 5× : isoler un détail"
+        },
+        {
+          "n": 172,
+          "title": "Le portail au couchant",
+          "place": null,
+          "skill": "Contre-jour et silhouette"
+        },
+        {
+          "n": 160,
+          "title": "L'obélisque et la tour",
+          "place": "Place de la Concorde",
+          "skill": "Plans superposés au téléobjectif"
+        },
+        {
+          "n": 70,
+          "title": "La colonnade",
+          "place": "Place de la Concorde",
+          "skill": "Heure bleue : lampes et ciel en équilibre"
+        },
+        {
+          "n": 72,
+          "title": "Deux lanternes",
+          "place": "Place de la Concorde",
+          "skill": "Heure bleue : lampes et ciel en équilibre"
+        },
+        {
+          "n": 143,
+          "title": "L'heure bleue",
+          "place": "Place de la Concorde",
+          "skill": "Heure bleue : lampes et ciel en équilibre"
+        },
+        {
+          "n": 1,
+          "title": "Fenêtres allumées",
+          "place": "Paris",
+          "skill": "Lumière chaude contre ciel froid"
+        }
+      ]
+    }
+  ]
+}
