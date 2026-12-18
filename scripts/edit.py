@@ -1,4 +1,4 @@
-"""Phase 4: develop the 30 selected photos in the 'Ardoise' look, individually adjusted.
+"""Phase 4: develop the selected photos in the 'Ardoise' look, individually adjusted.
 
 Outputs
   edited/full/<id>.jpg          full resolution, q95, original colour profile, EXIF without GPS
@@ -73,13 +73,42 @@ PER = {
     143: dict(ev=0.25, curve=lift(0.19)),
     162: dict(ev=0.20, curve=lift(0.20), crop=(0, 0.40, 1, 1)),  # empty black sky removed
     # added after the team's final pick (17 Dec 2026); several were already filtered on the phone
-    93:  dict(ev=0.0),                                              # reflection on the Marne
+    93:  dict(ev=-0.1, crop=(0, 0, 1, 0.62), clarity=0.4, sat=1.15, sat_green=1.0, sat_blue=1.0, sat_warm=1.15,
+              curve=[(0, 0.0), (0.22, 0.11), (0.5, 0.5), (0.78, 0.87), (1, 1.0)], temp=-0.02,
+              split_shadow=(0, 0), split_high=(0, 0), vignette=0.15),   # reflection: read as painting, so crop the empty water, more contrast and colour (team request 18 Dec)
+    92:  dict(ev=-0.05),                                             # houseboats, pair of 91
     149: dict(ev=-0.05, temp=-0.08, sat_warm=0.80, sat=0.66),       # phone filter pushed the leaves orange
     150: dict(ev=0.0, sat=0.8),                                      # already a grey edit on the phone
     152: dict(ev=0.0, temp=-0.07, sat_warm=0.88),                    # vintage phone filter, cool it gently
     154: dict(ev=0.0, **BW),                                         # already black and white on the phone
     160: dict(ev=0.05, curve=lift(0.19)),
     131: dict(ev=0.0, temp=-0.03, sat_warm=1.10),                    # keep the child's skin natural
+    # second team pick (18 Dec 2026)
+    2:   dict(ev=0.05, curve=lift(0.19)),                           # dusk, dark branches
+    25:  dict(ev=0.05, curve=lift(0.19)),                           # shot at EV -1.19, open the bird a little
+    31:  dict(ev=0.0, sat_blue=0.7),
+    67:  dict(ev=0.0, sat_blue=0.62),                               # strong blue sky
+    68:  dict(ev=0.0, sat_green=0.5),                               # green neon sign
+    71:  dict(ev=0.05, curve=lift(0.19)),
+    75:  dict(ev=-0.05, sat_warm=0.9),                              # red fountain lights
+    76:  dict(ev=-0.05, sat_warm=0.9),
+    77:  dict(ev=0.0, sat_warm=0.9),
+    81:  dict(ev=-0.05),
+    98:  dict(ev=0.0),
+    122: dict(ev=0.0, temp=-0.025, sat_warm=1.12),                  # same coat as 123: keep skin from going grey
+    133: dict(ev=0.0, temp=-0.03, sat_warm=1.10),                   # keep the child's skin natural
+    141: dict(ev=0.10, curve=lift(0.19)),
+    146: dict(ev=0.0),
+    148: dict(ev=0.0, temp=-0.05, sat_warm=0.92),                   # warm phone filter
+    153: dict(ev=0.0, **BW),                                         # already black and white on the phone
+    155: dict(ev=0.0, temp=-0.07, sat_warm=0.88),                    # vintage phone filter, cool it gently
+    158: dict(ev=-0.05, sat_warm=0.92, sat_blue=0.65),
+    159: dict(ev=0.0, sat=0.65, sat_blue=0.65),
+    161: dict(ev=-0.05, sat_blue=0.6),                               # very saturated blue sky
+    165: dict(ev=0.0, sat_warm=0.9),                                 # red background
+    170: dict(ev=-0.10, temp=-0.09, sat_warm=0.92),                  # same statue as 64: tame the orange
+    176: dict(ev=0.0),
+    144: dict(ev=0.0, curve=lift(0.19), sat_blue=0.75),               # Louvre pyramid at blue hour (25 Oct 2025, kept by the team)
 }
 
 EXIF_KEEP_MAIN = [271, 272, 305, 306]                         # Make, Model, Software, DateTime

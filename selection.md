@@ -1,6 +1,6 @@
 # Selection: Paris, lumière d'hiver
 
-Phase 2: approved on 17 Dec 2026 with changes (see *Changes after review*).
+Phase 2: approved on 17 Dec 2026 with changes (see *Changes after review*). Final pick changed by the team on 18 Dec 2026 (see *Second pick* and *Final list*): 33 photos (see *Shortlist*). The tables below describe the first selection of 30.
 
 ## Inventory summary
 
@@ -212,3 +212,55 @@ Phones: 22 iPhone 16 Pro, 5 iPhone 17, 2 iPhone 14 Pro Max (#157, #162), 1 Pixel
 - The skills list is mine to decide, so it is grounded in EXIF.
 - #64 added, #94 removed, #46 swapped for #88 and #90 to balance the days.
 - 15 Dec photo #1: GPS places it in central Paris; caption will say "Paris" only.
+
+## Second pick (18 Dec 2026)
+
+The team picked 40 photos on the `choisir/` page; #144 (`IMG_7500`, 25 Oct 2025, another trip) was then dropped. **39 photos.**
+
+- **Kept (14):** #1, #41, #63, #70, #72, #88, #143, #149, #150, #152, #154, #157, #160, #172.
+- **Added (25):** #2, #25, #31, #67, #68, #71, #75, #76, #77, #81, #98, #122, #133, #141, #146, #148, #153, #155, #158, #159, #161, #162, #165, #170, #176.
+- **Removed (16):** #4, #13, #35, #40, #52, #55, #60, #64, #86, #89, #90, #91, #93, #123, #131, #142.
+
+The "Ciel d'étain" chapter is gone (only #88 of the Joinville series stayed, now opening the first chapter). New chapters:
+
+| Chapter | Photos |
+|---|---|
+| Lumière rasante | #88, #146, #25, #148, #31, #149, #98, #150, #152, #41, #157, #158, #170, #67 |
+| Visages | #165, #122, #153, #155, #154, #133 |
+| Quand les lampes s'allument | #172, #63, #141, #159, #68, #2, #1 |
+| L'heure bleue | #161, #160, #71, #75, #76, #77, #70, #72, #143, #176, #81, #162 |
+
+- #157 now stands alone (its pair #55 was removed) and is titled "L'arche à contre-jour".
+- Places come from GPS (offline) where it exists. Pixel files have no GPS: #170 is placed at Place des Pyramides because the gilded Jeanne d'Arc statue is recognisable; #98, #165 and #176 show no place. #81 is 439 m from the nearest known point, so it shows no place either.
+- Settings for the new photos are in `scripts/edit.py` (block "second team pick").
+
+## Final list (18 Dec 2026)
+
+The team's final pick had 38 photos. #144 was in it again (the picker page remembered it) and stays out, as decided earlier. **37 photos.**
+
+- **Added:** #35 Filaments, #92 Les péniches, #93 Le reflet.
+- **Removed:** #70, #76, #98, #152, #176.
+- "Ciel d'étain" is back as a short first chapter (Joinville-le-Pont, 17 Dec): #92, #88, #93.
+- **#93 Le reflet, re-edited at the team's request.** It read like a painting and was confusing. The empty bottom of the frame (38% of the height, flat grey water) is cropped away so the reflection fills the frame. It has stronger contrast (deeper blacks, brighter whites, more local contrast) and more of its own colour (saturation 1.15 instead of the series' 0.72). It is still the right way up: flipping it would change the photo, not just the edit.
+
+| Chapter | Photos |
+|---|---|
+| Ciel d'étain | #92, #88, #93 |
+| Lumière rasante | #146, #25, #148, #31, #149, #150, #41, #157, #158, #170, #67 |
+| Visages | #165, #122, #153, #155, #154, #133 |
+| Quand les lampes s'allument | #172, #63, #141, #159, #68, #35, #2, #1 |
+| L'heure bleue | #161, #160, #71, #75, #77, #72, #143, #81, #162 |
+
+## Shortlist (18 Dec 2026): 33 photos
+
+- **Removed:** #1, #25, #68, #77, #133.
+- **Kept on Claude's advice:** #143, still the opening photo, and #92, so "Ciel d'étain" keeps its wide view.
+- **#144 "La pyramide" kept at the team's request.** It was taken on 25 Oct 2025 at the Louvre, so it is outside the week. The team asked for it to be dated 17 Dec. It is not, because that date would be false. Its caption shows **no date** (`"hide_date": true` in `gallery_selection.json`), and the tagline now reads "pour la plupart du 15 au 17 décembre 2026". The EXIF in the exported file keeps the real date.
+
+| Chapter | Photos |
+|---|---|
+| Ciel d'étain | #92, #88, #93 |
+| Lumière rasante | #146, #148, #31, #149, #150, #41, #157, #158, #170, #67 |
+| Visages | #165, #122, #153, #155, #154 |
+| Quand les lampes s'allument | #172, #63, #141, #159, #35, #2 |
+| L'heure bleue | #144, #161, #160, #71, #75, #72, #143, #81, #162 |

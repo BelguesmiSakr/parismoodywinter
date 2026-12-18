@@ -54,7 +54,7 @@ def main():
         t = im.copy(); t.thumbnail((420, 420), Image.LANCZOS); t.save(IMG / f"{pid}_tile.jpg", quality=82)
         im.save(IMG / f"{pid}_thumb.jpg", quality=85)
         return dict(id=pid, n=p["n"], title=p["title"], place=p.get("place"), skill=p.get("skill"),
-                    exif=exif_line(r), date=date_fr(r), w=w, h=h)
+                    exif=exif_line(r), date=None if p.get("hide_date") else date_fr(r), w=w, h=h)
 
     chapters = [dict(key=c["key"], title=c["title"], sub=c.get("sub", ""), photos=[add(p) for p in c["photos"]])
                 for c in SEL["chapters"]]

@@ -1,5 +1,5 @@
 {
-  "_comment": "Choix final des photos. Modifier l'ordre, les titres ou les lieux ici, puis lancer scripts/build_gallery.py. 'n' = numéro de la planche contact (work/contact_sheets). 'place': null si le lieu n'est pas sûr.",
+  "_comment": "Choix final des photos. Modifier l'ordre, les titres ou les lieux ici, puis lancer scripts/build_gallery.py. 'n' = numéro de la planche contact (work/contact_sheets). 'place': null si le lieu n'est pas sûr. 'hide_date': true = pas de date affichée (photo prise hors de la semaine).",
   "opening": 143,
   "chapters": [
     {
@@ -8,28 +8,10 @@
       "sub": "Joinville-le-Pont, 17 décembre",
       "photos": [
         {
-          "n": 86,
-          "title": "Le saule",
-          "place": "Joinville-le-Pont",
-          "skill": "Téléobjectif 5× : isoler un détail"
-        },
-        {
-          "n": 89,
-          "title": "Rideau de saule",
-          "place": "Joinville-le-Pont",
-          "skill": "Lumière chaude contre ciel froid"
-        },
-        {
-          "n": 91,
-          "title": "Péniches sous les branches",
+          "n": 92,
+          "title": "Les péniches",
           "place": "Joinville-le-Pont",
           "skill": "Cadrage naturel"
-        },
-        {
-          "n": 90,
-          "title": "L'allée nue",
-          "place": "Joinville-le-Pont",
-          "skill": "Symétrie et lignes de fuite ; conversion noir et blanc"
         },
         {
           "n": 88,
@@ -41,44 +23,32 @@
           "n": 93,
           "title": "Le reflet",
           "place": "Joinville-le-Pont",
-          "skill": "Composer avec un reflet"
+          "skill": "Composer avec un reflet ; contraste et couleur renforcés"
         }
       ]
     },
     {
-      "key": "rasante",
+      "key": "jour",
       "title": "Lumière rasante",
       "sub": "Le soleil bas du 16 décembre",
       "photos": [
         {
-          "n": 41,
-          "title": "Les lampadaires du Pont Neuf",
-          "place": "Pont Neuf",
-          "skill": "Contre-jour et silhouette"
-        },
-        {
-          "n": 4,
-          "title": "Le rayon",
+          "n": 146,
+          "title": "La corneille",
           "place": "Jardin des Halles",
-          "skill": "Lumière rasante et reflet d'objectif"
+          "skill": "Téléobjectif 3× : isoler un sujet"
         },
         {
-          "n": 40,
-          "title": "La pierre et la ville",
-          "place": "Pont Neuf",
-          "skill": "Mise au point sélective, arrière-plan flou"
+          "n": 148,
+          "title": "Le cadrage",
+          "place": "Jardin des Halles",
+          "skill": "Photographier le photographe"
         },
         {
-          "n": 55,
-          "title": "L'arche, +2 EV",
-          "place": "Musée du Louvre",
-          "skill": "Correction d'exposition positive"
-        },
-        {
-          "n": 157,
-          "title": "L'arche, −1,19 EV",
-          "place": "Musée du Louvre",
-          "skill": "Correction d'exposition négative"
+          "n": 31,
+          "title": "Les ballons",
+          "place": "Jardin des Halles",
+          "skill": "Contre-plongée sur un ciel uni"
         },
         {
           "n": 149,
@@ -93,10 +63,34 @@
           "skill": "Contre-plongée"
         },
         {
-          "n": 152,
-          "title": "Par l'embrasure",
+          "n": 41,
+          "title": "Les lampadaires du Pont Neuf",
           "place": "Pont Neuf",
-          "skill": "Cadrage naturel à contre-jour"
+          "skill": "Contre-jour et silhouette"
+        },
+        {
+          "n": 157,
+          "title": "L'arche à contre-jour",
+          "place": "Musée du Louvre",
+          "skill": "Correction d'exposition négative"
+        },
+        {
+          "n": 158,
+          "title": "Rue de Rivoli au soleil",
+          "place": "Rue de Rivoli",
+          "skill": "Lumière rasante sur les façades"
+        },
+        {
+          "n": 170,
+          "title": "Jeanne d'Arc dorée",
+          "place": "Place des Pyramides",
+          "skill": "Téléobjectif : isoler un détail"
+        },
+        {
+          "n": 67,
+          "title": "La haie taillée",
+          "place": "Jardin des Tuileries",
+          "skill": "Diagonale et silhouette"
         }
       ]
     },
@@ -106,65 +100,47 @@
       "sub": "Rencontres au fil de la marche",
       "photos": [
         {
-          "n": 52,
-          "title": "La harpiste",
-          "place": "Pont des Arts",
-          "skill": "Téléobjectif 5× : isoler un détail"
+          "n": 165,
+          "title": "Le chien",
+          "place": null,
+          "skill": "Mode portrait, arrière-plan flou"
         },
         {
-          "n": 123,
+          "n": 122,
           "title": "Manteau crème",
           "place": "Près du Pont Neuf",
           "skill": "Mise au point sélective, arrière-plan flou"
         },
         {
-          "n": 142,
-          "title": "Sous la grande roue",
-          "place": "Rue de Rivoli",
-          "skill": "Correction d'exposition négative"
+          "n": 153,
+          "title": "L'objectif",
+          "place": "Pont Neuf",
+          "skill": "Portrait de rue en noir et blanc"
         },
         {
-          "n": 13,
-          "title": "La corneille",
-          "place": "Jardin des Halles",
-          "skill": "Mise au point sélective, arrière-plan flou"
-        },
-        {
-          "n": 64,
-          "title": "Jeanne d'Arc au soleil couchant",
-          "place": "Place des Pyramides",
-          "skill": "Téléobjectif 5× : isoler un détail"
+          "n": 155,
+          "title": "La harpiste",
+          "place": "Pont des Arts",
+          "skill": "Portrait dans son décor"
         },
         {
           "n": 154,
           "title": "L'accordéoniste",
           "place": "Pont Neuf",
           "skill": "Portrait de rue en noir et blanc"
-        },
-        {
-          "n": 131,
-          "title": "Le passage",
-          "place": "Rue de Rivoli",
-          "skill": "Mise au point sélective, arrière-plan flou"
         }
       ]
     },
     {
       "key": "lampes",
       "title": "Quand les lampes s'allument",
-      "sub": "Quand le jour tombe",
+      "sub": "Tuileries et rue de Rivoli, à la tombée du jour",
       "photos": [
         {
-          "n": 35,
-          "title": "Filaments",
-          "place": "Les Halles",
-          "skill": "Lumière chaude contre ciel froid"
-        },
-        {
-          "n": 60,
-          "title": "Balcon, rue de Rivoli",
-          "place": "Rue de Rivoli",
-          "skill": "Téléobjectif 5× : isoler un détail"
+          "n": 172,
+          "title": "Le portail au couchant",
+          "place": null,
+          "skill": "Contre-jour et silhouette"
         },
         {
           "n": 63,
@@ -173,10 +149,48 @@
           "skill": "Téléobjectif 5× : isoler un détail"
         },
         {
-          "n": 172,
-          "title": "Le portail au couchant",
-          "place": null,
-          "skill": "Contre-jour et silhouette"
+          "n": 141,
+          "title": "La grande roue",
+          "place": "Jardin des Tuileries",
+          "skill": "Correction d'exposition négative"
+        },
+        {
+          "n": 159,
+          "title": "Le manège dans les branches",
+          "place": "Jardin des Tuileries",
+          "skill": "Plans superposés"
+        },
+        {
+          "n": 35,
+          "title": "Filaments",
+          "place": "Les Halles",
+          "skill": "Lumière chaude contre ciel froid"
+        },
+        {
+          "n": 2,
+          "title": "Le réverbère",
+          "place": "Paris",
+          "skill": "Lumière chaude contre ciel froid"
+        }
+      ]
+    },
+    {
+      "key": "bleue",
+      "title": "L'heure bleue",
+      "sub": "Le Louvre, la Concorde, puis les Champs-Élysées",
+      "photos": [
+        {
+          "n": 144,
+          "title": "La pyramide",
+          "place": "Musée du Louvre",
+          "skill": "Heure bleue : lampes et ciel en équilibre",
+          "hide_date": true
+        },
+        {
+          "n": 161,
+          "title": "Guirlandes sur la Concorde",
+          "place": "Place de la Concorde",
+          "skill": "Heure bleue : lampes et ciel en équilibre"
         },
         {
           "n": 160,
@@ -185,10 +199,16 @@
           "skill": "Plans superposés au téléobjectif"
         },
         {
-          "n": 70,
-          "title": "La colonnade",
+          "n": 71,
+          "title": "La tour et la fontaine",
           "place": "Place de la Concorde",
           "skill": "Heure bleue : lampes et ciel en équilibre"
+        },
+        {
+          "n": 75,
+          "title": "La fontaine rouge et l'obélisque",
+          "place": "Place de la Concorde",
+          "skill": "Téléobjectif 5× : plans superposés"
         },
         {
           "n": 72,
@@ -203,10 +223,16 @@
           "skill": "Heure bleue : lampes et ciel en équilibre"
         },
         {
-          "n": 1,
-          "title": "Fenêtres allumées",
-          "place": "Paris",
-          "skill": "Lumière chaude contre ciel froid"
+          "n": 81,
+          "title": "Les ampoules",
+          "place": null,
+          "skill": "Répétition et flou d'arrière-plan"
+        },
+        {
+          "n": 162,
+          "title": "Les Champs-Élysées",
+          "place": "Champs-Élysées",
+          "skill": "Photo de nuit : lignes de fuite"
         }
       ]
     }
