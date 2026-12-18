@@ -14,3 +14,6 @@ edited/
 # Local tool settings and design reference screenshots
 .claude/
 exp*.png
+
+# Full-resolution files for the course submission (107 MB), rebuilt from edited/
+rendu/

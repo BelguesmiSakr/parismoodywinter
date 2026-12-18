@@ -1,0 +1,23 @@
+# Netlify: the site is the static folder gallery/ (no build step).
+# Images and data are produced locally by scripts/edit.py and scripts/build_gallery.py,
+# then committed; Netlify only serves the files.
+[build]
+  publish = "gallery"
+  command = ""
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "DENY"
+
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/fx/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
